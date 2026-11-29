@@ -1,0 +1,6 @@
+path: C:/Dev/projects/cv-ml/data/derived/detection_v1
+train: train/images
+val: valid/images
+test: test/images
+nc: 45
+names: ["ATX Port", "Air Core Inductor", "Aluminium Capacitor", "Bobbin inductor", "Buzzer", "CMOS Battery", "CPU Slot", "Ceramic capacitor", "Chip Inductor", "Clock Oscillator", "Connector", "Contact Pads", "DIP Switch", "Diode", "Electrolytic Capacitor", "Expansion Port", "Fan", "Ferrite Core Inductor", "Fuse", "Heat Sink", "High frequency transformer", "High power transformers", "IC", "ISA Slot", "LAN Port", "LED", "MELF Resistors", "MOSFET", "Pin Header", "Polymer Capacitor", "Potentiometer", "RAM Slot", "RCA Connector", "RCA port", "Relay", "Resistor", "SIMM Slot", "Tantalum Capacitor", "Toroidal inductor", "Transformer", "Transistor", "USB port", "VGA Port", "VGA connector", "Zener Diode"]

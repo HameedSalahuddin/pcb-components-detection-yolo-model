@@ -1,0 +1,10 @@
+﻿{
+    "images":  275,
+    "classes":  45,
+    "validBoxes":  11582,
+    "issues":  2676,
+    "readable":  275,
+    "unusualAspect":  0,
+    "sampleImages":  12,
+    "output":  "C:\\Dev\\projects\\cv-ml\\audit"
+}

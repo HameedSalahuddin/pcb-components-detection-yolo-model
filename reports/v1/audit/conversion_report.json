@@ -1,0 +1,210 @@
+{
+  "source_zip": "C:\\Dev\\projects\\cv-ml\\resources\\eWaste PCBs Classification.v1i.yolo26.zip",
+  "source_sha256_before": "cbf8167d720e5f1860ac32852b0728b3ed8ad598cec889a3e66a0d69f292bbb8",
+  "derived_dataset": "C:\\Dev\\projects\\cv-ml\\data\\derived\\detection_v1",
+  "conversion_method": "polygon min/max x/y to enclosing axis-aligned YOLO box",
+  "classes": {
+    "count": 45,
+    "names_in_order": [
+      "ATX Port",
+      "Air Core Inductor",
+      "Aluminium Capacitor",
+      "Bobbin inductor",
+      "Buzzer",
+      "CMOS Battery",
+      "CPU Slot",
+      "Ceramic capacitor",
+      "Chip Inductor",
+      "Clock Oscillator",
+      "Connector",
+      "Contact Pads",
+      "DIP Switch",
+      "Diode",
+      "Electrolytic Capacitor",
+      "Expansion Port",
+      "Fan",
+      "Ferrite Core Inductor",
+      "Fuse",
+      "Heat Sink",
+      "High frequency transformer",
+      "High power transformers",
+      "IC",
+      "ISA Slot",
+      "LAN Port",
+      "LED",
+      "MELF Resistors",
+      "MOSFET",
+      "Pin Header",
+      "Polymer Capacitor",
+      "Potentiometer",
+      "RAM Slot",
+      "RCA Connector",
+      "RCA port",
+      "Relay",
+      "Resistor",
+      "SIMM Slot",
+      "Tantalum Capacitor",
+      "Toroidal inductor",
+      "Transformer",
+      "Transistor",
+      "USB port",
+      "VGA Port",
+      "VGA connector",
+      "Zener Diode"
+    ]
+  },
+  "counts": {
+    "images": 275,
+    "existing_box_annotations_copied": 8907,
+    "polygon_annotations_converted": 2675,
+    "output_annotation_rows": 11582,
+    "empty_label_files_preserved": 1,
+    "splits": {
+      "train": {
+        "images": 243,
+        "label_files": 243,
+        "existing_boxes": 7842,
+        "converted_polygons": 2388
+      },
+      "valid": {
+        "images": 22,
+        "label_files": 22,
+        "existing_boxes": 619,
+        "converted_polygons": 239
+      },
+      "test": {
+        "images": 10,
+        "label_files": 10,
+        "existing_boxes": 446,
+        "converted_polygons": 48
+      }
+    }
+  },
+  "suspicious_mosfet_candidates_for_manual_review": [
+    {
+      "image": "train/images/rec5_jpg.rf.bf23ad4e38956f9c5298ffca5cb4e564.jpg",
+      "class_id": 27,
+      "class_name": "MOSFET",
+      "existing_box_line": 55,
+      "polygon_line": 14,
+      "iou": 0.82289676,
+      "both_annotations_preserved": true,
+      "review_note": "High IoU duplicate candidate only; preserve both until manually reviewed."
+    },
+    {
+      "image": "train/images/rec5_jpg.rf.d54e4244ee72a44d70226c3fe8e8830e.jpg",
+      "class_id": 27,
+      "class_name": "MOSFET",
+      "existing_box_line": 55,
+      "polygon_line": 14,
+      "iou": 0.82289676,
+      "both_annotations_preserved": true,
+      "review_note": "High IoU duplicate candidate only; preserve both until manually reviewed."
+    },
+    {
+      "image": "train/images/rec5_jpg.rf.f23ea82cc7b1204380c6b2500e57eb81.jpg",
+      "class_id": 27,
+      "class_name": "MOSFET",
+      "existing_box_line": 55,
+      "polygon_line": 14,
+      "iou": 0.81092002,
+      "both_annotations_preserved": true,
+      "review_note": "High IoU duplicate candidate only; preserve both until manually reviewed."
+    }
+  ],
+  "validation": {
+    "image_counts_and_splits_unchanged": {
+      "passed": true,
+      "source_count": 275,
+      "output_count": 275
+    },
+    "label_files_match_images": {
+      "passed": true,
+      "output_label_count": 275
+    },
+    "images_copied_byte_for_byte": {
+      "passed": true,
+      "checked": 275
+    },
+    "derived_yaml_is_valid": {
+      "passed": true
+    },
+    "class_names_and_order_unchanged": {
+      "passed": true,
+      "class_count": 45
+    },
+    "yaml_paths_exist": {
+      "passed": true,
+      "paths": [
+        "train/images",
+        "valid/images",
+        "test/images"
+      ]
+    },
+    "empty_label_files_preserved": {
+      "passed": true,
+      "count": 1,
+      "files": [
+        "valid/labels/rec3_jpg.rf.8dd46956e371b97ad4478181c8229aa2.txt"
+      ]
+    },
+    "every_nonempty_row_has_five_values": {
+      "passed": true,
+      "rows": 11582
+    },
+    "class_ids_valid": {
+      "passed": true,
+      "valid_range": "0..44"
+    },
+    "coordinates_finite_and_normalized": {
+      "passed": true
+    },
+    "positive_box_width_and_height": {
+      "passed": true
+    },
+    "boxes_inside_image_boundaries": {
+      "passed": true,
+      "dimensions_checked": 275
+    },
+    "all_existing_box_annotations_preserved": {
+      "passed": true,
+      "count": 8907
+    },
+    "all_polygon_annotations_converted_once": {
+      "passed": true,
+      "count": 2675
+    },
+    "train_valid_test_split_counts": {
+      "passed": true,
+      "splits": {
+        "train": {
+          "images": 243,
+          "label_files": 243,
+          "existing_boxes": 7842,
+          "converted_polygons": 2388
+        },
+        "valid": {
+          "images": 22,
+          "label_files": 22,
+          "existing_boxes": 619,
+          "converted_polygons": 239
+        },
+        "test": {
+          "images": 10,
+          "label_files": 10,
+          "existing_boxes": 446,
+          "converted_polygons": 48
+        }
+      }
+    },
+    "three_suspicious_mosfet_candidates_preserved": {
+      "passed": true,
+      "count": 3
+    }
+  },
+  "warnings": [
+    "The three high-IoU MOSFET pairs are candidates only; both source annotations were retained.",
+    "Polygon-to-box conversion loses precise object outlines and can include background."
+  ],
+  "training_started": false
+}

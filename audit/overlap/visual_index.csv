@@ -1,0 +1,4 @@
+﻿"split","image","visual","pairs_over_0_5","max_iou"
+"train","train/images/rec5_jpg.rf.bf23ad4e38956f9c5298ffca5cb4e564.jpg","suspicious_examples/rec5_jpg.rf.bf23ad4e38956f9c5298ffca5cb4e564.overlap.jpg","1",
+"train","train/images/rec5_jpg.rf.d54e4244ee72a44d70226c3fe8e8830e.jpg","suspicious_examples/rec5_jpg.rf.d54e4244ee72a44d70226c3fe8e8830e.overlap.jpg","1",
+"train","train/images/rec5_jpg.rf.f23ea82cc7b1204380c6b2500e57eb81.jpg","suspicious_examples/rec5_jpg.rf.f23ea82cc7b1204380c6b2500e57eb81.overlap.jpg","1",

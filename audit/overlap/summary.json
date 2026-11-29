@@ -1,0 +1,12 @@
+{
+  "mixed_images": 82,
+  "all_box_polygon_pairs": 38318,
+  "positive_overlap_pairs": 808,
+  "iou_gt_0_5": 3,
+  "same_class_gt_0_5": 3,
+  "different_class_gt_0_5": 0,
+  "iou_gt_0_75": 3,
+  "same_class_gt_0_75": 3,
+  "different_class_gt_0_75": 0,
+  "images_visualized": 3
+}

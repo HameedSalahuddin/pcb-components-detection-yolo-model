@@ -1,0 +1,78 @@
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Conda and virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+conda-env/
+*.conda
+
+# Dataset images, labels, and raw archives
+data/
+resources/
+audit/visual_samples/
+audit/overlap/suspicious_examples/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Hugging Face cache
+.cache/
+.huggingface/
+hf_cache/
+huggingface/
+
+# Temporary training runs and checkpoints
+runs/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.torchscript
+
+# Preserve the organized V1 production checkpoint
+!models/yolo26n_v1/best.pt
+
+# Secrets and environment files
+.env
+.env.*
+*.pem
+*.key
+*.secret
+secrets/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
