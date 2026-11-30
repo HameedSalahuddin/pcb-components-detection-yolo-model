@@ -61,6 +61,7 @@ runs/
 
 # Preserve the organized V1 production checkpoint
 !models/yolo26n_v1/best.pt
+!models/yolo26n_electronics/best.pt
 
 # Secrets and environment files
 .env
